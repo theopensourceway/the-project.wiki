@@ -1,4 +1,4 @@
-On or about 20 January 2020 we want to have a growing body of "announcements" and surrounding content regarding the 2.0 release.
+On or about 27 January 2020 we want to have a growing body of "announcements" and surrounding content regarding the 2.0 release.
 
 1. Announcement that goes out on project list and forwarded to various venues.
 1. Marketing packet (to be defined)
