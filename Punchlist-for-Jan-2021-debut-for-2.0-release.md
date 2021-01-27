@@ -1,4 +1,4 @@
-Tracking via this page is now deprecated in favor of [this label on the project board](https://github.com/theopensourceway/theproject/projects/3?card_filter_query=label%3A%222.0+debut%22).
+**Tracking via this page is now deprecated in favor of [this label on the project board](https://github.com/theopensourceway/theproject/projects/3?card_filter_query=label%3A%222.0+debut%22).**
 
 
 On or about 27 January 2020 we want to have a growing body of "announcements" and surrounding content regarding the 2.0 release.
