@@ -1,1 +1,0 @@
-This section contains pages that chronicle the project's history.
