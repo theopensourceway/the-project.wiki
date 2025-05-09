@@ -15,3 +15,21 @@ Some related, even 'sibling', projects' logos:
 * [opensource.com](https://opensource.com):  ![Logo for opensource.com in the form of the words "open source .com" on stacked on three separate lines, in a lowercase sans-serif font.](https://opensource.com/sites/all/themes/opensource/images/footer_logo.svg)
 * [Teaching Open Source](http://teachingopensource.org) ([logo source](https://github.com/OSAS/posse-tos-logos/tree/master/TOS)):  ![Green leaf logo with letters "TOS" underneath in the same font as the POSSE and OSPRI logos.](http://teachingopensource.org/wp-content/uploads/2017/03/TOS_logo_120px_leafinitials-1.png)
   * [TOS POSSE](http://teachingopensource.org/posse/) ([logo source](https://github.com/OSAS/posse-tos-logos/tree/master/POSSE)):  ![Logo with the same font as TOS and OSPRI logos, with the capitalized word POSSE on top having the "O" replaced by an owl icon, and the words "Professors' Open Source Software Experience" underneath.](https://github.com/OSAS/posse-tos-logos/blob/master/POSSE/1_primary/POSSE_logo_primary_RGB.png)
+
+## Previous build processes
+Former versions of the Open Source Way Guidebook were published via scripted build process. These were the semi-automated steps for building the book from source into HTML and PDF, then publishing it on theopensourceway.org:
+
+1. Clone the `guidebook` and `theopensourceway_old_website` repos to your local system, side by side in the same directory
+   * The build/publish scripts expect the repos to be in the same directory.
+2. In the terminal `cd` into the directory where you have the clone of the `guidebook` repo.
+3. Make any changes to content in the Asciidoc source, then commit them and push the changes to GitHub.
+4. To build the book for testing your changes, from the command line inside of the `guidebook` directory, run this command:
+
+    > ./build-book.sh
+
+5. When the script is complete, there will be new PDF and HTML files in the same directory.
+6. To publish the book, run this command, which starts by rebuilding the book, copying it to the website repo, and then committing and pushing to GitHub.
+    > ./publish-book.sh
+7. Once the script has run, the automation will update theopensourceway.org within a few minutes typically.
+
+If you do not have an sshkey enabled with GitHub, the script will pause and wait for your password entry for the `git push` step.
