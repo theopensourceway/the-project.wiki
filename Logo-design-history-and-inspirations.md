@@ -5,6 +5,7 @@ The historical look and feel for the project is visible here:
 * https://www.theopensourceway.org/wiki/Main_Page (_the logo and dandelion background theme were contributed by the Red Hat Brand team who worked on the opensource.com design_)
   * Wiki header with text logo and dandelion theme:  ![Header image that is broadly an up close image several dandelion seeds, with the words "The Open Source Way" stacked in four lines as a type logo on the flush-left side of the image.](https://github.com/theopensourceway/theopensourceway_old_website/blob/master/website/media/images/tosw_wikimedia_header_1941x220.svg)
   * Barnraising aesthetic:  ![Stylized image of a group of people apparently involved in a 19th century barn raising, with the walls all raised, and several dozen of people dressed in 19th century clothing. Image ic CC BY SA 3.0 licensed.](https://www.theopensourceway.org/w/images/d/d3/Barnraising_TOSW.jpg)
+  * [Discussion of logos during 2020 rebranding](https://github.com/theopensourceway/the-project/issues/13)
 
 Some related, even 'sibling', projects' logos:
 
