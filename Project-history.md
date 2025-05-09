@@ -1,3 +1,5 @@
+## Logo design history and inspirations
+
 The historical look and feel for the project is visible here:
 
 * https://www.theopensourceway.org/
