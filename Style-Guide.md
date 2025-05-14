@@ -1,5 +1,3 @@
-# The Open Source Way Style Guide
-
 ## Days, months, times, numbers
 
 | Rule | Example |
