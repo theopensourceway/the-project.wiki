@@ -69,10 +69,11 @@ Material is complete. Any proposed edits or additions should be submitted as new
 ### To enter Final Review
 
 - [ ] Technical accuracy of materials has been confirmed
-- [ ] Material has been properly and completely typeset in Asciidoc
-- [ ] Authors and technical editors have completely resolved all oustanding issues and comments
+- [ ] Material has been properly and completely typeset in Markdown
+- [ ] Authors and technical editors have completely resolved all outstanding issues and comments
 
 ### To enter Completed
 
 - [ ] Material has been proofread one final time for spelling and grammatical errors
+- [ ] Editors have placed a reference to the new material in the `SUMMARY.md` table of contents file (if a new chapter)
 - [ ] Authors have acknowledged and/or approved all final changes
