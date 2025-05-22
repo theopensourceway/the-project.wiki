@@ -21,7 +21,8 @@
 
 | Rule | Example |
 | ---- | ------- |
-| **Use sentence case capitalization** for headlines, headings, subheadings, job titles, and most other situations. (Capitalize only first word, proper nouns, and first word after a colon or em-dash.)<br><br>*Exceptions*: Use title case for product, event, and award titles.<br><br>[See additional tips](http://tiny.cc/sentence-vs-title) | Join us for a town hall on Super Project 1.0 with vice president Mike Smith<br><br>Favorite beverage of ALDP graduates: Milk<br><br>Happening today—The OpenStack Summit<br><br>Google named among Fortune's Most Innovative Companies |
+| **Use title case capitalization** for titles of guidebook chapters.
+| **Use sentence case capitalization** for headlines, headings, subheadings, job titles, and most other situations. (Capitalize only first word, proper nouns, and first word after a colon or em-dash.)<br><br>*Exceptions*: Use title case for product, event, and award titles.<br><br>[See additional tips.](https://www.grammarly.com/blog/sentences/title-case-sentence-case/) | Join us for a town hall on Super Project 1.0 with vice president Mike Smith<br><br>Favorite beverage of ALDP graduates: Milk<br><br>Happening today—The OpenStack Summit<br><br>Google named among Fortune's Most Innovative Companies |
 
 ## Abbreviations and acronyms
 
