@@ -15,6 +15,7 @@
 | Always use **the Oxford (serial) comma.** | Apples, oranges, and bananas. |
 | Avoid exclamation points. | No more than one per document.<br><br>Zero, if possible. |
 | Avoid ampersands (&) or plus signs (+). | Use _only_ if truly necessary to omit 2 extra characters, in which case, use plus sign. |
+| **Do not** hyphenate "open source" | Follow [Open Source Initiative guidance](https://opensource.org/blog/is-open-source-ever-hyphenated) |
 
 ## Headlines and titles
 
