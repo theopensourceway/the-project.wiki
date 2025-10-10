@@ -41,3 +41,12 @@
 | That | Which |
 | ---- | ----- |
 | John's cars **that** are leased are never kept clean.<br><br>*(The dirty cars are specifically those that John leased; John might have non-leased cars that are kept clean.)* | John’s cars, **which** are leased, are never kept clean.<br><br>*(All of John’s cars are dirty. The fact that those cars are leased is not essential to the meaning of the sentence.)* |
+
+## Footnotes and inline links
+
+| Rule | Example |
+| ---- | ------- |
+Use **inline links** when referencing something accessible primarily online, such as an article published on a news website,  or a video—something the reader can choose to view immediately. | See the [Contributor Covenant](https://www.contributor-covenant.org/) for additional detail.<br><br>Shane Curcuru explains this concept in [his 2020 presentation on The Apache Way](https://www.youtube.com/watch?v=rI-4CpV6lP4). |
+Use **footnotes** when referencing something accessible primarily offline, such as an article published in a book or an episode of a television show—something the reader would need to view after reading. | This is a rather important concept[^producing-oss].<br> <br>[^producing-oss]: For more on this, see Chapter 4 of _Producing Open Source Software_ by Karl Fogel.
+
+Use **footnotes** when adding notes or ancillary details as background or context for a reader. | Project like _The Open Source Way_ have very peculiar footnote styles[^osw-footnotes].<br><br>[^osw-foonotes]: Incidentally, the Open Source Way project refined its footnote guidelines after five years of publication.
